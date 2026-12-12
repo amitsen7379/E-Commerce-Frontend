@@ -15,7 +15,7 @@ export function Login() {
         setLoading(true);
 
         try {
-            const response = await fetch("http://localhost:5005/login", {
+            const response = await fetch("https://e-commerce-backend-u0pc.onrender.com/login", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",
