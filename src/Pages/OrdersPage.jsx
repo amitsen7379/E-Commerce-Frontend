@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 
-const ORDERS_API_URL = "http://localhost:5005/api/orders";
+const ORDERS_API_URL = "https://e-commerce-backend-u0pc.onrender.com/api/orders";
 
 export default function OrdersPage() {
     const [orders, setOrders] = useState([]);
