@@ -21,7 +21,7 @@ export function Dashboard() {
       return;
     }
 
-    fetch("http://localhost:5005/profile", {
+    fetch("https://e-commerce-backend-u0pc.onrender.com/profile", {
       headers: {
         Authorization: `Bearer ${token}`,
       },
