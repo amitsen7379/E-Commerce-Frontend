@@ -20,7 +20,7 @@ export function FetchData() {
                 setError("");
 
                 const res = await fetch(
-                    "http://localhost:5005/api/products",
+                    "https://e-commerce-backend-u0pc.onrender.com/api/products",
                     { signal: controller.signal }
                 );
 
