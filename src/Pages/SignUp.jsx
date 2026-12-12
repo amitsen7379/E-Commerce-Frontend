@@ -14,7 +14,7 @@ export function SignUp() {
     setLoading(true);
 
     try {
-      const response = await fetch("http://localhost:5005/signup", {
+      const response = await fetch("https://e-commerce-backend-u0pc.onrender.com/signup", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
