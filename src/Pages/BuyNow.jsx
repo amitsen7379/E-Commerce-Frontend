@@ -157,7 +157,7 @@ export function BuyNow() {
             setOrderLoading(true);
 
             const response = await fetch(
-                "http://localhost:5005/api/orders",
+                "https://e-commerce-backend-u0pc.onrender.com/api/orders",
                 {
                     method: "POST",
                     headers: {
